@@ -45,7 +45,7 @@ ocupado: [
           { fecha: "2026-12-15", todoElDia: true },
 { fecha: "2026-12-31", todoElDia: true },
 { fecha: "2026-12-14", todoElDia: true },
-{ fecha: "2026-12-23", todoElDia: true }
+{ fecha: "2026-12-23", todoElDia: true },
 { fecha: "2026-12-30", desde: "8:00", hasta: "13:00" },
 { fecha: "2026-12-11", todoElDia: true },
 { fecha: "2026-12-12", todoElDia: true },
