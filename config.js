@@ -42,33 +42,14 @@ window.CONFIG = {
   //      { fecha: "2026-10-22", desde: "15:00", hasta: "17:15" },
   //      { fecha: "2026-10-24", todoElDia: true },
 ocupado: [  
-   { fecha: "2026-10-19", desde: "19:00", hasta: "20:00" },
-   { fecha: "2026-12-15", todoElDia: true },
-     { fecha: "2026-12-31", todoElDia: true },
-       { fecha: "2026-12-7", todoElDia: true },
-         { fecha: "2026-12-4", todoElDia: true },
-           { fecha: "2026-12-14", todoElDia: true },
-             { fecha: "2026-11-20", todoElDia: true },
-              { fecha: "2026-11-21", todoElDia: true },
-                { fecha: "2026-11-23", todoElDia: true },
-                  { fecha: "2026-11-24", todoElDia: true },
-                    { fecha: "2026-11-25", todoElDia: true },
-                      { fecha: "2026-10-28", todoElDia: true },
-                        { fecha: "2026-11-27", todoElDia: true },
-                        { fecha: "2026-10-24", desde: "14:00", hasta: "15:30" },
-                          { fecha: "2026-12-3", todoElDia: true },
-                          { fecha: "2026-11-3", todoElDia: true },
-                          { fecha: "2026-11-2", todoElDia: true },
-                          { fecha: "2026-10-29", desde: "17:00", hasta: "20:00" },
-                          { fecha: "2026-11-17", todoElDia: true },
-                          { fecha: "2026-11-18", todoElDia: true },
-                          { fecha: "2026-11-13", todoElDia: true },
-                          { fecha: "2026-11-30", todoElDia: true },
-                          { fecha: "2026-11-29", todoElDia: true },
-                          { fecha: "2026-11-16", todoElDia: true }
-                          { fecha: "2026-11-17", todoElDia: true }
-                          { fecha: "2026-12-6", todoElDia: true }
-                          { fecha: "2026-12-13", todoElDia: true }
-                          { fecha: "2026-11-13", desde: "17:00", hasta: "20:00" },
+{ fecha: "2026-12-15", todoElDia: true },
+{ fecha: "2026-12-31", todoElDia: true },
+{ fecha: "2026-12-14", todoElDia: true },
+{ fecha: "2026-12-13", todoElDia: true }
+{ fecha: "2026-12-23", todoElDia: true }
+{ fecha: "2026-12-30", desde: "8:00", hasta: "13:00" },
+{ fecha: "2026-12-11", todoElDia: true },
+{ fecha: "2026-12-12", todoElDia: true },
+{ fecha: "2026-12-13", todoElDia: true },
   ],
 };
