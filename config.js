@@ -42,7 +42,7 @@ window.CONFIG = {
   //      { fecha: "2026-10-22", desde: "15:00", hasta: "17:15" },
   //      { fecha: "2026-10-24", todoElDia: true },
 ocupado: [  
-{ fecha: "2026-12-15", todoElDia: true },
+          { fecha: "2026-12-15", todoElDia: true },
 { fecha: "2026-12-31", todoElDia: true },
 { fecha: "2026-12-14", todoElDia: true },
 { fecha: "2026-12-23", todoElDia: true }
