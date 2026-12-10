@@ -22,11 +22,11 @@ window.CONFIG = {
   //    Para dejar un día cerrado escribe []
   horarios: {
     0: [],
-    1: [13, 15, 17, 19],
-    2: [13, 15, 17, 19],
-    3: [10, 15, 17, 19],
+    1: [11, 13, 15, 17, 19],
+    2: [11, 13, 15, 17, 19],
+    3: [11, 13, 15, 17, 19],
     4: [11, 13, 15, 17, 19],
-    5: [12, 14, 16, 18],
+    5: [10, 12, 14, 16, 18],
     6: [12, 14]
   },
 
@@ -46,7 +46,7 @@ ocupado: [
 { fecha: "2026-12-31", todoElDia: true },
 { fecha: "2026-12-14", todoElDia: true },
 { fecha: "2026-12-23", todoElDia: true },
-{ fecha: "2026-12-30", desde: "8:00", hasta: "13:00" },
+{ fecha: "2026-12-30", desde: "10:00", hasta: "12:00" },
 { fecha: "2026-12-11", todoElDia: true },
 { fecha: "2026-12-12", todoElDia: true },
 { fecha: "2026-12-13", todoElDia: true },
